@@ -11,7 +11,9 @@ A professional, fully responsive website for **The Golden Crust Bakery**, a fami
 
 ## 🌐 Live Demo
 
-🔗 **[View Live Site](#)** _(replace with your Vercel URL after deployment)_
+🔗 **[View Live Site](https://apnoaitask3-pi.vercel.app)**
+
+👤 **Developer:** [GitHub](https://github.com/Shubhham-golekar) · [LinkedIn](https://www.linkedin.com/in/shubham-golekar-82492b321/)
 
 ---
 
@@ -91,7 +93,7 @@ Fully mobile-first responsive layout with breakpoints at:
 ### View Locally
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/apnoai-final-shubham.git
+git clone https://github.com/Shubhham-golekar/apnoai_task_3.git
 
 # Open in browser
 # Just double-click index.html — no build step needed!
